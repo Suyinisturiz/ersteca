@@ -16,10 +16,10 @@ export const COMPANY_INFO = {
   email: 'contacto@ersteca.com',
   socials: {
     whatsapp: 'https://wa.me/584144346225',
-    instagram: 'https://instagram.com/ersteca',
-    instagramHandle: '@ersteca',
-    tiktok: 'https://tiktok.com/@ersteca',
-    tiktokHandle: '@ersteca',
+    instagram: 'https://www.instagram.com/erste.ca/',
+    instagramHandle: '@erste.ca',
+    tiktok: 'https://www.tiktok.com/@erste.ca?_r=1&_t=ZS-9BXHxYG2PZp',
+    tiktokHandle: '@erste.ca',
   },
 };
 
