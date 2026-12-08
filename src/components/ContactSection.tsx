@@ -171,7 +171,10 @@ export const ContactSection: React.FC = () => {
                   className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:border-white/30 hover:bg-white/10"
                 >
                   <InstagramIcon className="h-4 w-4 text-signal" />
-                  Instagram
+                  <span>Instagram</span>
+                  <span className="font-mono text-[11px] font-normal text-anthracite-muted">
+                    {COMPANY_INFO.socials.instagramHandle}
+                  </span>
                 </a>
                 <a
                   href={COMPANY_INFO.socials.tiktok}
@@ -180,7 +183,10 @@ export const ContactSection: React.FC = () => {
                   className="inline-flex items-center gap-2 rounded-xl border border-white/10 bg-white/5 px-4 py-2.5 text-xs font-semibold text-white transition-all hover:border-white/30 hover:bg-white/10"
                 >
                   <TikTokIcon className="h-4 w-4 text-petrol-glow" />
-                  TikTok
+                  <span>TikTok</span>
+                  <span className="font-mono text-[11px] font-normal text-anthracite-muted">
+                    {COMPANY_INFO.socials.tiktokHandle}
+                  </span>
                 </a>
               </div>
             </div>

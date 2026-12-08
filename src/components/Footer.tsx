@@ -98,7 +98,8 @@ export const Footer: React.FC = () => {
                 href={COMPANY_INFO.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram ERSTECA"
+                aria-label={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
+                title={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
                 className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-anthracite-muted transition-all hover:border-signal hover:bg-signal/15 hover:text-white"
               >
                 <InstagramIcon className="h-4 w-4" />
@@ -107,7 +108,8 @@ export const Footer: React.FC = () => {
                 href={COMPANY_INFO.socials.tiktok}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="TikTok ERSTECA"
+                aria-label={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
+                title={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
                 className="flex h-9 w-9 items-center justify-center rounded-lg border border-white/10 bg-white/5 text-anthracite-muted transition-all hover:border-petrol-glow hover:bg-petrol/20 hover:text-white"
               >
                 <TikTokIcon className="h-4 w-4" />

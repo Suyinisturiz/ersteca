@@ -56,7 +56,8 @@ export const Navbar: React.FC = () => {
                 href={COMPANY_INFO.socials.instagram}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="Instagram ERSTECA"
+                aria-label={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
+                title={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
                 className="text-anthracite-muted transition-colors hover:text-white"
               >
                 <InstagramIcon className="h-3.5 w-3.5" />
@@ -65,7 +66,8 @@ export const Navbar: React.FC = () => {
                 href={COMPANY_INFO.socials.tiktok}
                 target="_blank"
                 rel="noopener noreferrer"
-                aria-label="TikTok ERSTECA"
+                aria-label={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
+                title={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
                 className="text-anthracite-muted transition-colors hover:text-white"
               >
                 <TikTokIcon className="h-3.5 w-3.5" />
@@ -196,7 +198,8 @@ export const Navbar: React.FC = () => {
                     href={COMPANY_INFO.socials.instagram}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="Instagram"
+                    aria-label={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
+                    title={`Instagram ${COMPANY_INFO.socials.instagramHandle}`}
                   >
                     <InstagramIcon className="h-4 w-4" />
                   </a>
@@ -204,7 +207,8 @@ export const Navbar: React.FC = () => {
                     href={COMPANY_INFO.socials.tiktok}
                     target="_blank"
                     rel="noopener noreferrer"
-                    aria-label="TikTok"
+                    aria-label={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
+                    title={`TikTok ${COMPANY_INFO.socials.tiktokHandle}`}
                   >
                     <TikTokIcon className="h-4 w-4" />
                   </a>
