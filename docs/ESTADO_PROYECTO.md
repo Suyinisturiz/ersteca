@@ -25,7 +25,7 @@
 ## Bitácora Reciente de Sesiones
 ### 2026-12-10 — Liderazgo Ejecutivo, Filosofía Corporativa y Galería de Equipamiento
 - **Realizado:**
-  - Edición ejecutiva del retrato del CEO (`public/images/ceo-ersteca.jpg`) alineado con la paleta corporativa de ERSTECA.
+  - Edición ejecutiva v2 del retrato del CEO (`public/images/ceo-ersteca.jpg`) refinado con mayor fidelidad facial a partir de referencia en primer plano, alineado con la paleta corporativa de ERSTECA.
   - Generación de 4 fotografías editoriales industriales (`public/images/equipos/ups-energia.jpg`, `transformadores-potencia.jpg`, `datacenter-redes.jpg`, `seguridad-ia.jpg`) cubriendo División I (Potencia/Respaldo) y División II (Redes/Data Centers y Seguridad IA).
   - Creación de `EquipmentShowcase.tsx` (`#equipamiento`) y `LeadershipPhilosophy.tsx` (`#nosotros`), integrando la filosofía corporativa (cita directiva, Misión, Visión, 4 Valores y compromisos ≤ 36 h / planos *as-built*).
   - Actualización de `src/data/content.ts` (`EQUIPMENT_CATALOG`, `LEADERSHIP_PHILOSOPHY`, `NAV_LINKS`) y `src/App.tsx` manteniendo alternancia oscuro/claro.
