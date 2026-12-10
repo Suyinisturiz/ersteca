@@ -29,6 +29,9 @@
 - [ ] **Calidad local:** Evaluar agregar ESLint + Prettier con configuración ligera para TypeScript/React.
 
 ## Fase 3 — Mejoras Comerciales y Evolución B2B (Por Definir)
+- [x] Sección de **Equipamiento & Suministro Industrial** (`EquipmentShowcase.tsx`) con galería fotográfica editorial de División I y División II.
+- [x] Sección de **Dirección General & Filosofía Corporativa** (`LeadershipPhilosophy.tsx`) con retrato ejecutivo del CEO, Misión, Visión y 4 Valores Corporativos.
+- [ ] Agregar nombre propio del CEO en `src/data/content.ts` cuando el cliente lo confirme.
 - [ ] Sección de **Casos de Éxito / Proyectos Ejecutados** (fotografías reales de instalaciones, racks, UPS, fibra).
 - [ ] Franja de **Marcas / Partners Tecnológicos** con los que trabaja ERSTECA.
 - [ ] Sección de **Preguntas Frecuentes (FAQ)** enfocada a gerentes de planta y TI.

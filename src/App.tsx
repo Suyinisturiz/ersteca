@@ -8,6 +8,8 @@ import { BentoServices } from './components/BentoServices';
 import { InteractiveEcosystem } from './components/InteractiveEcosystem';
 import { TurnkeyTimeline } from './components/TurnkeyTimeline';
 import { RoleSolutions } from './components/RoleSolutions';
+import { EquipmentShowcase } from './components/EquipmentShowcase';
+import { LeadershipPhilosophy } from './components/LeadershipPhilosophy';
 import { ContactSection } from './components/ContactSection';
 import { Footer } from './components/Footer';
 import { FloatingWhatsApp } from './components/FloatingWhatsApp';
@@ -49,6 +51,8 @@ export const App: React.FC = () => {
         <InteractiveEcosystem />
         <TurnkeyTimeline />
         <RoleSolutions />
+        <EquipmentShowcase />
+        <LeadershipPhilosophy />
         <ContactSection />
       </main>
       <Footer />

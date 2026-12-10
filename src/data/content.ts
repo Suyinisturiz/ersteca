@@ -33,11 +33,11 @@ export function buildWhatsAppUrl(customMessage?: string): string {
 }
 
 export const NAV_LINKS = [
-  { label: 'Riesgos Críticos', href: '#riesgos' },
   { label: 'Soluciones', href: '#soluciones' },
+  { label: 'Equipamiento', href: '#equipamiento' },
   { label: 'Ecosistema', href: '#ecosistema' },
   { label: 'Metodología', href: '#metodologia' },
-  { label: 'Sectores B2B', href: '#sectores' },
+  { label: 'Nosotros', href: '#nosotros' },
 ];
 
 export interface SilentRisk {
@@ -340,3 +340,134 @@ export const DECISION_MAKER_ROLES: DecisionMakerRole[] = [
     recommendedFocus: 'Seguridad Perimetral IA + Control de Acceso + Conectividad',
   },
 ];
+
+export interface EquipmentItem {
+  id: string;
+  division: string;
+  title: string;
+  subtitle: string;
+  image: string;
+  imageAlt: string;
+  highlights: string[];
+  specsTag: string;
+  whatsappPrompt: string;
+}
+
+export const EQUIPMENT_CATALOG: EquipmentItem[] = [
+  {
+    id: 'ups-respaldo',
+    division: 'DIVISIÓN I · RESPALDO ENERGÉTICO',
+    title: 'UPS Industriales, Plantas y Tableros TTA',
+    subtitle:
+      'Suministro, ensamblaje e integración de sistemas de alimentación ininterrumpida Online, grupos electrógenos, bancos de baterías, tableros de transferencia automática y soluciones fotovoltaicas.',
+    image: 'images/equipos/ups-energia.jpg',
+    imageAlt:
+      'Cuarto de respaldo eléctrico industrial con sistemas UPS Online, bancos de baterías y tablero TTA',
+    highlights: [
+      'UPS Online doble conversión e inversores de potencia',
+      'Tableros de distribución, CCM y transferencia automática (TTA)',
+      'Plantas eléctricas y sistemas fotovoltaicos de autonomía',
+    ],
+    specsTag: '0 ms · Doble Conversión',
+    whatsappPrompt:
+      'Hola ERSTECA, deseo cotizar suministro e instalación de sistemas UPS industriales, tableros TTA o respaldo energético.',
+  },
+  {
+    id: 'transformadores-media-tension',
+    division: 'DIVISIÓN I · POTENCIA ELÉCTRICA',
+    title: 'Transformadores y Celdas de Protección',
+    subtitle:
+      'Comercialización, montaje, pruebas y puesta en servicio de transformadores de distribución y potencia, celdas de seccionamiento y materiales electromecánicos de Alta, Media y Baja Tensión.',
+    image: 'images/equipos/transformadores-potencia.jpg',
+    imageAlt:
+      'Subestación eléctrica industrial con transformador de potencia y celdas de media tensión',
+    highlights: [
+      'Venta, alquiler y montaje de transformadores de potencia',
+      'Pruebas y puesta en marcha de celdas de maniobra y protección',
+      'Insumos y componentes para alta, media y baja tensión',
+    ],
+    specsTag: 'Alta · Media · Baja Tensión',
+    whatsappPrompt:
+      'Hola ERSTECA, requerimos cotización o soporte para transformadores eléctricos, celdas de protección o insumos electromecánicos.',
+  },
+  {
+    id: 'datacenter-networking',
+    division: 'DIVISIÓN II · REDES Y DATA CENTERS',
+    title: 'Data Centers, Fibra Óptica y Networking',
+    subtitle:
+      'Equipamiento activo multimarca, cableado estructurado Cat6/Cat6A, tendido y fusión de fibra óptica SM/MM, servidores On-Premise, virtualización y climatización de precisión.',
+    image: 'images/equipos/datacenter-redes.jpg',
+    imageAlt:
+      'Centro de datos corporativo con racks certificados, fibra óptica y switches empresariales',
+    highlights: [
+      'Switches, routers y radioenlaces Cisco, MikroTik y Ubiquiti',
+      'Adecuación de salas MDF/IDF, servidores y aire de precisión',
+      'Virtualización empresarial (Windows Server, Hyper-V, Proxmox VE)',
+    ],
+    specsTag: 'ANSI/TIA/EIA · ISO/IEC',
+    whatsappPrompt:
+      'Hola ERSTECA, nos interesa cotizar equipamiento de redes, fibra óptica, servidores o adecuación de Data Center.',
+  },
+  {
+    id: 'seguridad-control-acceso',
+    division: 'DIVISIÓN II · SEGURIDAD ELECTRÓNICA',
+    title: 'CCTV con Analítica IA y Control de Acceso',
+    subtitle:
+      'Videovigilancia IP industrial, grabadores NVR/DVR, monitoreo corporativo integrado y sistemas biométricos de control peatonal y vehicular con respaldo autónomo.',
+    image: 'images/equipos/seguridad-ia.jpg',
+    imageAlt:
+      'Cámara de videovigilancia IP industrial con analítica IA y terminal biométrico de control de acceso',
+    highlights: [
+      'Cámaras IP perimetrales con analítica inteligente 24/7',
+      'Control de acceso biométrico peatonal y vehicular',
+      'Supervisión remota corporativa e integración con respaldo UPS',
+    ],
+    specsTag: 'CCTV IP · Biometría 24/7',
+    whatsappPrompt:
+      'Hola ERSTECA, deseamos evaluar equipamiento de seguridad electrónica CCTV con IA y control de acceso para nuestras instalaciones.',
+  },
+];
+
+export const LEADERSHIP_PHILOSOPHY = {
+  eyebrow: 'Dirección General & Filosofía Corporativa',
+  title: 'Ingeniería con criterio ejecutivo y compromiso absoluto con tu continuidad.',
+  leaderRole: 'Dirección General · CEO',
+  leaderOrg: 'ENERGY RED SOLUCIONES, TECNOLOGÍA Y ELECTRICIDAD, C.A.',
+  portraitImage: 'images/ceo-ersteca.jpg',
+  portraitAlt: 'Dirección General — CEO de ERSTECA',
+  quote:
+    'En ERSTECA no entregamos equipos aislados: diseñamos e integramos ecosistemas donde la potencia eléctrica y las telecomunicaciones trabajan en perfecta sincronía para que tu operación nunca se detenga.',
+  manifesto:
+    'Nacimos con la convicción de cerrar la brecha entre la ingeniería eléctrica de potencia y la infraestructura tecnológica moderna. Acompañamos a cada empresa desde el levantamiento técnico hasta la puesta en marcha llave en mano, respondiendo con rigor normativo, ética profesional y tiempos de respuesta medibles.',
+  mission:
+    'Ofrecer soluciones integrales en ingeniería eléctrica, telecomunicaciones, infraestructura TI y seguridad electrónica, proveyendo equipos de alta calidad, consultoría especializada y soporte técnico con excelencia operativa para garantizar la continuidad del negocio.',
+  vision:
+    'Consolidarnos como la firma líder en integración tecnológica y eléctrica a nivel nacional, reconocidos por nuestra versatilidad técnica, respuesta inmediata, competitividad comercial y alianzas sólidas en el sector privado y público.',
+  values: [
+    {
+      title: 'Excelencia Técnica',
+      description:
+        'Cumplimiento estricto de normas nacionales e internacionales (ANSI/TIA/EIA e ISO/IEC) con planos as-built y certificación en cada obra.',
+    },
+    {
+      title: 'Versatilidad e Innovación',
+      description:
+        'Integración multidisciplinaria que une alta, media y baja tensión con fibra óptica, servidores y seguridad inteligente.',
+    },
+    {
+      title: 'Confiabilidad y Compromiso',
+      description:
+        'Enfoque total en la continuidad operativa, respaldo post-venta y capacidad de asistencia técnica nacional en un máximo de 36 horas.',
+    },
+    {
+      title: 'Transparencia y Ética',
+      description:
+        'Relaciones comerciales claras, dimensionamiento honesto según carga real y acompañamiento directo desde la dirección técnica.',
+    },
+  ],
+  guarantees: [
+    { metric: '≤ 36 h', label: 'Asistencia técnica nacional' },
+    { metric: '100%', label: 'Planos as-built y certificación' },
+    { metric: '2 Divisiones', label: 'Potencia Eléctrica + TI & Redes' },
+  ],
+};
