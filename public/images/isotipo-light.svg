@@ -1,26 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 128" fill="none" role="img" aria-label="Isotipo ERSTECA">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 144 116" fill="none" role="img" aria-label="Isotipo ERSTECA">
   <!-- Upper Petrol Conduit -->
   <path
-    d="M140 8V18C140 21 138 23 135 23H34C28 23 24 27 22 33L14 63C13 67 16 70 20 70H24"
-    stroke="#2D6A68"
+    d="M128 8V16C128 18.8 126 20.5 123.2 20.5H30C24.5 20.5 20.6 24.2 19 29.8L12.5 55"
+    stroke="#38A3A0"
     stroke-width="13"
     stroke-linecap="round"
     stroke-linejoin="round"
   />
-  <!-- Petrol Connector Head -->
+  <!-- Petrol Connector Cap -->
   <path
-    d="M52 38H35C22 38 15 49 14 63C13 78 21 88 34 88H41L52 38Z"
-    fill="#2D6A68"
+    d="M46 34H31C19 34 12.5 44 11.5 57C10.5 71 18 80 30 80H36.5L46 34Z"
+    fill="#38A3A0"
   />
   <!-- Geometric Bold Italic E (Light version for dark surfaces) -->
   <path
-    d="M64 38H114L111.5 50H76.5L74.8 57.5H106L103.6 68.5H72.4L70.7 76H105L102.4 88H53L64 38Z"
+    d="M57 34H106L103.4 46.5H70.2L68.4 54.5H98.2L95.8 66H66L64.2 74H97.4L94.8 86.5H45.5L57 34Z"
     fill="#FFFFFF"
   />
   <!-- Lower Signal Orange Conduit -->
   <path
-    d="M118 65H138C143 65 146 69 145 74L138 100C137 104 133 107 129 107H34C30 107 27 110 27 114V121"
-    stroke="#E04F26"
+    d="M108 60H124.5C129.5 60 132.5 64 131.2 69L125.2 92.5C124 96.5 120.5 99 116 99H29C25.2 99 22.5 101.8 22.5 105.5V109"
+    stroke="#F05A28"
     stroke-width="13"
     stroke-linecap="round"
     stroke-linejoin="round"

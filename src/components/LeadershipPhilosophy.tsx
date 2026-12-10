@@ -28,7 +28,7 @@ export const LeadershipPhilosophy: React.FC = () => {
           theme="light"
           eyebrow={LEADERSHIP_PHILOSOPHY.eyebrow}
           title={LEADERSHIP_PHILOSOPHY.title}
-          subtitle={`Respaldo directivo, rigor normativo y visión de largo plazo desde ${COMPANY_INFO.fullName}.`}
+          subtitle={`Respaldo directivo, rigor normativo y visión de largo plazo desde ${COMPANY_INFO.fullName}`}
         />
 
         <div className="mt-14 grid items-start gap-10 lg:grid-cols-12 lg:gap-12">

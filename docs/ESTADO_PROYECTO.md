@@ -29,6 +29,7 @@
   - Generación de 4 fotografías editoriales industriales (`public/images/equipos/ups-energia.jpg`, `transformadores-potencia.jpg`, `datacenter-redes.jpg`, `seguridad-ia.jpg`) cubriendo División I (Potencia/Respaldo) y División II (Redes/Data Centers y Seguridad IA).
   - Creación de `EquipmentShowcase.tsx` (`#equipamiento`) y `LeadershipPhilosophy.tsx` (`#nosotros`), integrando la filosofía corporativa (cita directiva, Misión, Visión, 4 Valores y compromisos ≤ 36 h / planos *as-built*).
   - Actualización de `src/data/content.ts` (`EQUIPMENT_CATALOG`, `LEADERSHIP_PHILOSOPHY`, `NAV_LINKS`) y `src/App.tsx` manteniendo alternancia oscuro/claro.
+  - Refinamiento del isotipo vectorial y favicon transparente edge-to-edge adaptativo (`prefers-color-scheme`) + corrección de doble punto (`C.A.`) en `LeadershipPhilosophy.tsx`.
   - Build verificado y merge a `main` para despliegue en GitHub Pages.
 - **Siguiente paso:** Agregar nombre del CEO cuando se confirme y completar los puntos técnicos/SEO restantes de Fase 1.
 
