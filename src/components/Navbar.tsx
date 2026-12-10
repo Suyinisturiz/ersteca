@@ -24,23 +24,32 @@ export const Navbar: React.FC = () => {
         }`}
       >
         <div className="mx-auto flex max-w-7xl items-center justify-between px-6 py-2 font-mono text-[11px] tracking-wider text-anthracite-muted">
-          <div className="flex items-center gap-5">
-            <span className="inline-flex items-center gap-1.5 text-white/90">
+          <div className="flex items-center gap-4">
+            <span className="inline-flex items-center gap-1.5 text-white/95">
               <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-petrol-glow" />
-              RIF {COMPANY_INFO.rif}
+              {COMPANY_INFO.fullName}
             </span>
             <span className="text-white/25">|</span>
-            <span>{COMPANY_INFO.coordinates}</span>
+            <span className="text-white/80">RIF {COMPANY_INFO.rif}</span>
           </div>
 
-          <div className="flex items-center gap-5">
-            <a
-              href={`tel:${COMPANY_INFO.phoneDisplay.replace(/\s+/g, '')}`}
-              className="inline-flex items-center gap-1.5 text-white/80 transition-colors hover:text-white"
-            >
+          <div className="flex items-center gap-4">
+            <div className="inline-flex items-center gap-2 text-white/80">
               <Phone className="h-3 w-3 text-petrol-glow" />
-              {COMPANY_INFO.phoneDisplay}
-            </a>
+              <a
+                href={`tel:${COMPANY_INFO.phoneDisplay.replace(/\s+/g, '')}`}
+                className="transition-colors hover:text-white"
+              >
+                {COMPANY_INFO.phoneDisplay}
+              </a>
+              <span className="text-white/25">/</span>
+              <a
+                href={`tel:${COMPANY_INFO.secondaryPhoneDisplay.replace(/\s+/g, '')}`}
+                className="transition-colors hover:text-white"
+              >
+                {COMPANY_INFO.secondaryPhoneDisplay}
+              </a>
+            </div>
             <span className="text-white/25">|</span>
             <div className="flex items-center gap-3">
               <a
@@ -81,23 +90,46 @@ export const Navbar: React.FC = () => {
       <div
         className={`transition-all duration-300 ${
           scrolled
-            ? 'border-b border-white/10 bg-anthracite/90 py-3.5 shadow-executive backdrop-blur-xl'
-            : 'bg-gradient-to-b from-anthracite-deep/80 to-transparent py-5'
+            ? 'border-b border-white/10 bg-anthracite/90 py-3 shadow-executive backdrop-blur-xl'
+            : 'bg-gradient-to-b from-anthracite-deep/85 to-transparent py-4 lg:py-5'
         }`}
       >
         <nav className="mx-auto flex max-w-7xl items-center justify-between px-5 sm:px-6">
           {/* Official Brand Logo (Light text version for dark architectural header) */}
-          <a
+          <motion.a
             href="#inicio"
-            className="group flex items-center gap-3 focus:outline-none"
+            initial={{ opacity: 0, y: -8, scale: 0.94 }}
+            animate={{ opacity: 1, y: 0, scale: 1 }}
+            transition={{ duration: 0.6, delay: 1.35, ease: [0.16, 1, 0.3, 1] }}
+            className="group relative flex shrink-0 items-center gap-3 focus:outline-none"
             aria-label="ERSTECA Inicio"
           >
-            <img
-              src={`${import.meta.env.BASE_URL}images/logo-light.png`}
-              alt="ERSTECA Ingeniería e Integración Tecnológica"
-              className="h-9 w-auto object-contain transition-transform duration-300 group-hover:scale-[1.02] sm:h-10"
-            />
-          </a>
+            <span className="relative inline-block">
+              <img
+                src={`${import.meta.env.BASE_URL}images/logo-light.png`}
+                alt="ERSTECA Ingeniería e Integración Tecnológica"
+                className={`w-auto object-contain drop-shadow-[0_3px_16px_rgba(72,169,166,0.28)] transition-all duration-300 group-hover:scale-[1.03] ${
+                  scrolled ? 'h-12 sm:h-14' : 'h-14 sm:h-16 lg:h-20'
+                }`}
+              />
+              <span
+                aria-hidden="true"
+                className="pointer-events-none absolute inset-0 overflow-hidden"
+                style={{
+                  WebkitMaskImage: `url(${import.meta.env.BASE_URL}images/logo-light.png)`,
+                  maskImage: `url(${import.meta.env.BASE_URL}images/logo-light.png)`,
+                  WebkitMaskSize: 'contain',
+                  maskSize: 'contain',
+                  WebkitMaskRepeat: 'no-repeat',
+                  maskRepeat: 'no-repeat',
+                  WebkitMaskPosition: 'center',
+                  maskPosition: 'center',
+                }}
+              >
+                <span className="animate-logo-sheen-nav logo-sheen-hover block h-full w-1/2 bg-gradient-to-r from-transparent via-white/80 to-transparent" />
+              </span>
+            </span>
+          </motion.a>
 
           {/* Desktop Navigation Links */}
           <ul className="hidden items-center gap-1 lg:flex">
@@ -179,12 +211,17 @@ export const Navbar: React.FC = () => {
               </a>
 
               <div className="flex items-center justify-between px-1 pt-1">
-                <a
-                  href={`tel:${COMPANY_INFO.phoneDisplay.replace(/\s+/g, '')}`}
-                  className="font-mono text-xs text-white/80"
-                >
-                  {COMPANY_INFO.phoneDisplay}
-                </a>
+                <div className="flex flex-col gap-0.5 font-mono text-xs text-white/80">
+                  <a href={`tel:${COMPANY_INFO.phoneDisplay.replace(/\s+/g, '')}`}>
+                    {COMPANY_INFO.phoneDisplay}
+                  </a>
+                  <a
+                    href={`tel:${COMPANY_INFO.secondaryPhoneDisplay.replace(/\s+/g, '')}`}
+                    className="text-anthracite-muted"
+                  >
+                    {COMPANY_INFO.secondaryPhoneDisplay}
+                  </a>
+                </div>
                 <div className="flex items-center gap-4 text-anthracite-muted">
                   <a
                     href={COMPANY_INFO.socials.whatsapp}

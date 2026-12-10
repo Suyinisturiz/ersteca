@@ -18,11 +18,15 @@ export const Footer: React.FC = () => {
               <img
                 src={`${import.meta.env.BASE_URL}images/logo-light.png`}
                 alt="ERSTECA"
-                className="h-10 w-auto object-contain"
+                className="h-16 w-auto object-contain drop-shadow-[0_3px_16px_rgba(72,169,166,0.24)] sm:h-20"
               />
             </a>
 
-            <p className="mt-4 max-w-md font-display text-base font-medium italic text-white/90">
+            <p className="mt-3 max-w-md font-mono text-xs font-semibold uppercase tracking-wider text-petrol-glow">
+              {COMPANY_INFO.fullName}
+            </p>
+
+            <p className="mt-3 max-w-md font-display text-base font-medium italic text-white/90">
               “{COMPANY_INFO.slogan}.”
             </p>
 
@@ -33,6 +37,11 @@ export const Footer: React.FC = () => {
             </p>
 
             <div className="mt-5 inline-flex items-center gap-3 rounded-lg border border-white/10 bg-white/[0.03] px-3.5 py-2 font-mono text-xs text-white/85">
+              <img
+                src={`${import.meta.env.BASE_URL}images/isotipo-light.svg`}
+                alt="Isotipo ERSTECA"
+                className="h-4 w-auto object-contain"
+              />
               <span>{COMPANY_INFO.name}</span>
               <span className="text-petrol-glow">•</span>
               <span>RIF {COMPANY_INFO.rif}</span>
@@ -120,8 +129,8 @@ export const Footer: React.FC = () => {
 
         <div className="mt-12 flex flex-col items-center justify-between gap-3 border-t border-white/10 pt-6 text-xs text-anthracite-muted sm:flex-row">
           <p>
-            © {currentYear} {COMPANY_INFO.name} ({COMPANY_INFO.rif}). Todos los
-            derechos reservados.
+            © {currentYear} {COMPANY_INFO.fullName} ({COMPANY_INFO.name} ·{' '}
+            {COMPANY_INFO.rif}). Todos los derechos reservados.
           </p>
           <p className="font-mono text-[11px]">{COMPANY_INFO.location}</p>
         </div>

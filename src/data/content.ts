@@ -5,15 +5,17 @@
 
 export const COMPANY_INFO = {
   name: 'ERSTECA',
+  fullName: 'ENERGY RED SOLUCIONES, TECNOLOGÍA Y ELECTRICIDAD, C.A.',
   rif: 'J-506738163',
   slogan: 'Conectamos el presente y aseguramos el futuro de tu empresa',
   location: 'Valencia, Estado Carabobo, Venezuela',
   shortLocation: 'Valencia, Carabobo · Cobertura Nacional',
   coordinates: "10°10'N 68°00'W · ZONA INDUSTRIAL VALENCIA",
   phoneDisplay: '+58 414-4346225',
+  secondaryPhoneDisplay: '+58 424-4743541',
+  phones: ['+58 414-4346225', '+58 424-4743541'],
   whatsappNumber: '584144346225', // Solo dígitos con código de país para wa.me
-  // ↓ Actualiza estos 3 campos cuando tengas los definitivos:
-  email: 'contacto@ersteca.com',
+  email: 'energyredsoluciones@gmail.com',
   socials: {
     whatsapp: 'https://wa.me/584144346225',
     instagram: 'https://www.instagram.com/erste.ca/',

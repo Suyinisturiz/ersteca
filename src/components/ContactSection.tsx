@@ -95,24 +95,31 @@ export const ContactSection: React.FC = () => {
             />
 
             <div className="mt-9 space-y-4">
-              <a
-                href={buildWhatsAppUrl()}
-                target="_blank"
-                rel="noopener noreferrer"
-                className="group flex items-start gap-4 rounded-2xl border border-anthracite-border bg-anthracite-surface/80 p-4 transition-colors hover:border-petrol/60"
-              >
+              <div className="flex items-start gap-4 rounded-2xl border border-anthracite-border bg-anthracite-surface/80 p-4 transition-colors hover:border-petrol/60">
                 <div className="flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-petrol/20 text-petrol-glow">
                   <Phone className="h-5 w-5" />
                 </div>
                 <div>
                   <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
-                    Teléfono Directo / WhatsApp B2B
+                    Teléfonos Directos / WhatsApp B2B
                   </p>
-                  <p className="mt-0.5 font-mono text-base font-semibold text-white group-hover:text-petrol-glow">
-                    {COMPANY_INFO.phoneDisplay}
-                  </p>
+                  <div className="mt-1 flex flex-wrap items-center gap-x-3 gap-y-1 font-mono text-base font-semibold text-white">
+                    <a
+                      href={`tel:${COMPANY_INFO.phoneDisplay.replace(/\s+/g, '')}`}
+                      className="transition-colors hover:text-petrol-glow"
+                    >
+                      {COMPANY_INFO.phoneDisplay}
+                    </a>
+                    <span className="text-white/25">/</span>
+                    <a
+                      href={`tel:${COMPANY_INFO.secondaryPhoneDisplay.replace(/\s+/g, '')}`}
+                      className="transition-colors hover:text-petrol-glow"
+                    >
+                      {COMPANY_INFO.secondaryPhoneDisplay}
+                    </a>
+                  </div>
                 </div>
-              </a>
+              </div>
 
               <a
                 href={`mailto:${COMPANY_INFO.email}`}

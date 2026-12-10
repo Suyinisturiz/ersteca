@@ -107,7 +107,7 @@ export const RoleSolutions: React.FC = () => {
                     <img
                       src={`${import.meta.env.BASE_URL}images/logo-dark.png`}
                       alt="ERSTECA"
-                      className="h-7 w-auto object-contain"
+                      className="h-12 w-auto object-contain sm:h-14"
                     />
                     <span className="rounded-full bg-petrol-tint px-3 py-1 font-mono text-[10px] font-semibold uppercase tracking-wider text-petrol-dark">
                       Atención B2B

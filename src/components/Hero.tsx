@@ -16,7 +16,7 @@ export const Hero: React.FC = () => {
   return (
     <section
       id="inicio"
-      className="relative min-h-screen overflow-hidden bg-anthracite-deep pt-28 text-white lg:pt-36"
+      className="relative min-h-screen overflow-hidden bg-anthracite-deep pt-36 text-white lg:pt-48"
     >
       {/* Blueprint architectural grid + radial ambient lighting */}
       <div className="pointer-events-none absolute inset-0 bg-blueprint-dark bg-grid-size opacity-80" />
@@ -158,8 +158,11 @@ export const Hero: React.FC = () => {
               {/* Top Console Chrome */}
               <div className="flex items-center justify-between border-b border-white/10 pb-4">
                 <div className="flex items-center gap-2.5">
-                  <span className="h-2.5 w-2.5 rounded-full bg-signal" />
-                  <span className="h-2.5 w-2.5 rounded-full bg-petrol" />
+                  <img
+                    src={`${import.meta.env.BASE_URL}images/isotipo-light.svg`}
+                    alt="Isotipo ERSTECA"
+                    className="h-5 w-auto object-contain"
+                  />
                   <span className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
                     MONITOR DE CONTINUIDAD // ERSTECA
                   </span>
@@ -299,44 +302,62 @@ export const Hero: React.FC = () => {
           initial={{ opacity: 0, y: 16 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 0.65, delay: 0.5 }}
-          className="mt-14 grid grid-cols-2 gap-4 rounded-2xl border border-white/10 bg-white/[0.025] p-5 backdrop-blur-md sm:grid-cols-4 sm:gap-6 sm:px-8"
+          className="mt-14 rounded-2xl border border-white/10 bg-white/[0.025] p-5 backdrop-blur-md sm:px-8"
         >
-          <div className="border-white/10 sm:border-r sm:pr-4">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
-              Registro Corporativo
-            </p>
-            <p className="mt-1 font-mono text-sm font-semibold text-white sm:text-base">
+          <div className="mb-4 flex flex-wrap items-center justify-between gap-2 border-b border-white/10 pb-3.5">
+            <div className="flex items-center gap-2.5">
+              <img
+                src={`${import.meta.env.BASE_URL}images/isotipo-light.svg`}
+                alt="Isotipo ERSTECA"
+                className="h-5 w-auto shrink-0 object-contain"
+              />
+              <p className="font-display text-xs font-semibold uppercase tracking-wide text-white/95 sm:text-sm">
+                {COMPANY_INFO.fullName}
+              </p>
+            </div>
+            <span className="font-mono text-[11px] text-petrol-glow">
               RIF {COMPANY_INFO.rif}
-            </p>
+            </span>
           </div>
 
-          <div className="border-white/10 sm:border-r sm:pr-4">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
-              Sede Operativa
-            </p>
-            <p className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-white sm:text-base">
-              <MapPin className="h-3.5 w-3.5 text-signal" />
-              Valencia, Carabobo
-            </p>
-          </div>
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4 sm:gap-6">
+            <div className="border-white/10 sm:border-r sm:pr-4">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
+                Registro Corporativo
+              </p>
+              <p className="mt-1 font-mono text-sm font-semibold text-white sm:text-base">
+                RIF {COMPANY_INFO.rif}
+              </p>
+            </div>
 
-          <div className="border-white/10 sm:border-r sm:pr-4">
-            <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
-              Modalidad de Obra
-            </p>
-            <p className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-white sm:text-base">
-              <Cpu className="h-3.5 w-3.5 text-petrol-glow" />
-              Proyectos Llave en Mano
-            </p>
-          </div>
+            <div className="border-white/10 sm:border-r sm:pr-4">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
+                Sede Operativa
+              </p>
+              <p className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-white sm:text-base">
+                <MapPin className="h-3.5 w-3.5 text-signal" />
+                Valencia, Carabobo
+              </p>
+            </div>
 
-          <div>
-            <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
-              Enfoque Exclusivo
-            </p>
-            <p className="mt-1 text-sm font-semibold text-white sm:text-base">
-              Sector Industrial y B2B
-            </p>
+            <div className="border-white/10 sm:border-r sm:pr-4">
+              <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
+                Modalidad de Obra
+              </p>
+              <p className="mt-1 inline-flex items-center gap-1.5 text-sm font-semibold text-white sm:text-base">
+                <Cpu className="h-3.5 w-3.5 text-petrol-glow" />
+                Proyectos Llave en Mano
+              </p>
+            </div>
+
+            <div>
+              <p className="font-mono text-[11px] uppercase tracking-wider text-anthracite-muted">
+                Enfoque Exclusivo
+              </p>
+              <p className="mt-1 text-sm font-semibold text-white sm:text-base">
+                Sector Industrial y B2B
+              </p>
+            </div>
           </div>
         </motion.div>
       </div>

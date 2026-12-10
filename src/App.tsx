@@ -1,5 +1,6 @@
 import React, { useEffect } from 'react';
 import Lenis from 'lenis';
+import { BrandIntro } from './components/BrandIntro';
 import { Navbar } from './components/Navbar';
 import { Hero } from './components/Hero';
 import { SilentRisks } from './components/SilentRisks';
@@ -39,6 +40,7 @@ export const App: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-anthracite text-white">
+      <BrandIntro />
       <Navbar />
       <main>
         <Hero />
